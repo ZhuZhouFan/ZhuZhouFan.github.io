@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-One paper was accepted to Neurips 2026 main track. Congrats to Yingbo and Zeyu! 
+One paper was accepted to NeurIPS 2026 main track. Congrats to Yingbo and Zeyu! 
